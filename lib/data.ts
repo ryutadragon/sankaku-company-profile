@@ -122,21 +122,6 @@ export const projects: Project[] = [
       { value: "ゼロイチ", label: "企画・運用" },
     ],
   },
-  {
-    id: "sotetsu",
-    client: "相模鉄道 / Sotetsu",
-    headline: "鉄道会社のSNSを、\nエンタメに。",
-    subtitle: "相鉄公式Instagram @sagami_railway 運用",
-    description:
-      "新型車両13000系のデビュー動画で、アカウント史上最大のエンゲージメントを記録。リーチは前月比+1,147%と、堅い印象になりがちな鉄道会社の公式SNSをエンタメコンテンツへと変革しました。",
-    thumbnail:
-      "https://img.youtube.com/vi/2mGi0rQEgMc/maxresdefault.jpg",
-    tags: ["Instagram運用", "SNSマーケティング", "鉄道・交通"],
-    stats: [
-      { value: "19,394", label: "いいね（単一投稿）" },
-      { value: "+1,147%", label: "リーチ前月比" },
-    ],
-  },
 ];
 
 export const strengths: Strength[] = [
@@ -176,7 +161,6 @@ export const clients = [
   "LayerX",
   "Goodpatch",
   "PIVOT",
-  "相鉄グループ",
   "IFA Leading",
   "AlphaDrive",
   "伊勢丹新宿",
