@@ -54,7 +54,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm font-light text-muted-foreground">
               <li>YouTube動画制作（企画〜納品）</li>
               <li>映像制作・ブランドムービー</li>
-              <li>SNS運用・コンテンツ戦略</li>
+              <li>YouTubeチャンネル運営・コンテンツ戦略</li>
             </ul>
             <Separator className="my-6 bg-border" />
             <a

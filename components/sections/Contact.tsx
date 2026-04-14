@@ -30,7 +30,7 @@ export default function Contact() {
         </h2>
 
         <p className="text-sm text-muted-foreground font-light leading-relaxed max-w-md mx-auto mb-12">
-          映像制作・YouTube戦略・SNS運用に関するご相談は
+          映像制作・YouTube戦略に関するご相談は
           <br />
           お気軽にお問い合わせください。
           <br />

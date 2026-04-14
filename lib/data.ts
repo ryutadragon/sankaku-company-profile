@@ -47,7 +47,7 @@ export const services: Service[] = [
     label: "OPERATION",
     title: "運用・分析",
     description:
-      "SNS運用、YouTubeチャンネル運営、データ分析、改善サイクル。継続的にPDCAを回し、成果を最大化します。",
+      "YouTubeチャンネル運営、データ分析、改善サイクル。継続的にPDCAを回し、成果を最大化します。",
   },
 ];
 
@@ -144,7 +144,7 @@ export const strengths: Strength[] = [
     num: "03",
     title: "継続運用のノウハウ",
     description:
-      "YouTube・Instagram・Podcastを横断した継続運用の経験。単発ではなく\u201cチャンネルを育てる\u201d視点で、PDCAを回し成果を積み上げます。",
+      "YouTube・Podcastを横断した継続運用の経験。単発ではなく\u201cチャンネルを育てる\u201d視点で、PDCAを回し成果を積み上げます。",
   },
   {
     id: "ai",
